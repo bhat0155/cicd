@@ -54,6 +54,7 @@ pipeline {
         steps {
             withCredentials([string(credentialsId: 'github', variable: 'GITHUB_TOKEN')]) {
                 sh '''
+                    apt-get update -qq && apt-get install -y -qq git
                     git config user.email "ekamsingh643@gmail.com"
                     git config user.name "Ekam Bhatia"
                     BUILD_NUMBER=${BUILD_NUMBER}
