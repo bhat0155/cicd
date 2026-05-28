@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: spring-boot-app
-        image: ekamsinghbhatia/ultimate-cicd:replaceImageTag
+        image: ekamsinghbhatia/ultimate-cicd:10
         ports:
         - containerPort: 8080
